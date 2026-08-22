@@ -1,0 +1,10 @@
+{
+  "DESIGN_NAME": "janus_emit",
+  "VERILOG_FILES": ["dir::janus_emit.v"],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 9,
+  "PNR_SDC_FILE": "dir::janus.sdc",
+  "SIGNOFF_SDC_FILE": "dir::janus.sdc",
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY_PCT": 55
+}
