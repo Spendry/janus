@@ -43,4 +43,4 @@ Python 3 and Icarus Verilog, run from the repo root. No other dependencies.
 
 ## Credit and license
 
-Sammuel Pendry, developed with Claude (Anthropic). CC BY 4.0.
+S. Pendry, developed with Claude (Anthropic). CC BY 4.0.
